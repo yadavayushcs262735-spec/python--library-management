@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All About Horses</title>
+
+    <!-- Basic, easy-to-read CSS styles -->
+    <style>
+        /* Page background, font, and text color */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f6f2;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        /* Centered card container for the page content */
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Centered header section */
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #5c3a21;
+            margin-bottom: 5px;
+        }
+
+        /* Responsive horse image */
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            display: block;
+            margin: 20px 0;
+        }
+
+        /* Section heading and bullet list */
+        h2 {
+            color: #5c3a21;
+            margin-top: 25px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Clean styling for added audio and video sections */
+        .media-box {
+            background-color: #f9f6f2;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        audio, video {
+            max-width: 100%;
+            border-radius: 8px;
+            margin-top: 8px;
+        }
+
+        /* Simple centered footer */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #eeeeee;
+            font-size: 14px;
+            color: #777777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Centered Header -->
+        <header>
+            <h1><marquee> The Beauty of Horses </marquee></h1>
+            <p>Graceful, strong, and loyal animals</p>
+        </header>
+
+        <!-- Main Horse Image with Fallback -->
+        <img 
+            src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=1000&q=80" 
+            onerror="this.onerror=null;this.src='https://placehold.co/800x500/5C3A21/FFFFFF?text=Horse+Photo';"
+            alt="A brown horse standing in a green field"
+        >
+
+        <!-- Short Welcoming Paragraph -->
+        <p>
+            Welcome! Horses have been faithful companions to humans for thousands of years. 
+            Known for their speed, intelligence, and gentle spirit, they are loved around the world 
+            for riding, sports, and peaceful walks in nature.
+        </p>
+
+        <!-- 3-Item Bulleted List of Fun Facts -->
+        <h2>Fun Facts About Horses</h2>
+        <ul>
+            <li>Horses can sleep both lying down and standing up.</li>
+            <li>They have the largest eyes of any land mammal, giving them nearly 360-degree vision.</li>
+            <li>A baby horse (called a foal) can stand and walk within just a few hours after birth.</li>
+        </ul>
+
+        <!-- Horse Audio Section (from Horse auido.html) -->
+        <div class="media-box">
+            <h2>Listen to a Horse</h2>
+            <audio controls>
+                <source src="Horse.ogg" type="audio/ogg">
+                <source src="Horse.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+
+        <!-- Horse Video Section (from movie.html) -->
+        <div class="media-box">
+            <h2>Watch Horse Video</h2>
+            <video width="400" controls>
+                <source src="movie.mp4" type="video/mp4">
+                <source src="movie.ogg" type="video/ogg">
+                Your browser does not support HTML video.
+            </video>
+        </div>
+
+        <!-- Simple Footer -->
+        <footer>
+            <p>&copy; 2026 Simple Horse Web Page | Made with HTML &amp; CSS</p>
+        </footer>
+    </div>
+
+</body>
+</html>
